@@ -18,7 +18,7 @@
 - [Network pharmacology](https://bioinfoxlab.org/network-pharmacology.html): targets, protein–protein interaction networks, GO and KEGG enrichment, Cytoscape figures. About 3 days.
 - [Immunoinformatics and in silico vaccine design](https://bioinfoxlab.org/vaccine-design.html): epitope prediction, multi-epitope vaccine constructs, docking and dynamics. About 5 days.
 - [AI and cheminformatics](https://bioinfoxlab.org/ai-cheminformatics.html): molecular descriptors, QSAR and interpretable machine learning. 5–7 days.
-- [Training](https://bioinfoxlab.org/training.html): live hands-on cohorts and internships on Google Meet.
+- [Applied Bioinformatics Internship](https://bioinfoxlab.org/training.html): 2-month live online internship, 19 December 2026 – 19 February 2027, with a mentored research project and one research manuscript.
 - Reviewer revisions: the extra analysis a journal reviewer asks for, written up for the response letter.
 
 ## Pages
