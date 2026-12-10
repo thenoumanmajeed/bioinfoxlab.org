@@ -27,7 +27,8 @@ Owner: Muhammad Nouman Majeed. Plain HTML/CSS/JS, no build step, no framework.
 | services.html | 8 service lines as a hover-preview index (rows link to each service page), turnaround list, how a project runs, reviewer-revision band |
 | molecular-docking.html, dft-quantum-chemistry.html, bioinformatics-genomics.html, network-pharmacology.html, vaccine-design.html, ai-cheminformatics.html | One page per service: steps, deliverables, turnaround, tools (only tools named elsewhere on the site), who works on it, Service JSON-LD |
 | molecular-dynamics.html | MD service page: protein–ligand/MM-PBSA deliverables, report excerpts (from the real report), 23 graphs from a 100 ns GROMACS run |
-| training.html | Applied Bioinformatics Internship only: header, figures, programme details, fee and payment (no previous trainings) |
+| training.html | Training overview: header, figures, a "Now enrolling" band linking to internship.html (no previous trainings) |
+| internship.html | Applied Bioinformatics Internship: programme details, 7 modules, rewards, poster, fee, registration form and payment (own menu item 05, added 10 Dec 2026) |
 | team.html | At a glance, founder, 7 experts, legal advisor, campus-network band (all bios in 3rd person; photos in assets/img/team/) |
 | campus-network.html | The 26 independent sales representatives as compact cards (moved off team.html) |
 | research.html | 4 featured papers, journals, link to founder.html#publications |
@@ -109,7 +110,7 @@ Three MD graphs are kept but not shown because they are flawed: 05_rmsd_matrix_2
 - Photos: assets/img/shoaib-siddique.webp (navy suit, glasses) and assets/img/mohsin-raza.webp (no glasses; source is only 237×254, ask for a larger one). assets/img/zeeshan-ghani.webp (Zeeshan, office photo, small source).
 
 ## Trainings
-Latest (shown as the only current offer): **Applied Bioinformatics Internship** (owner's poster, 10 Dec 2026: assets/img/applied-bioinformatics-internship-poster.webp)
+Latest (shown as the only current offer, on its own page internship.html, as the owner asked): **Applied Bioinformatics Internship** (owner's poster, 10 Dec 2026: assets/img/applied-bioinformatics-internship-poster.webp)
 - 2-month online programme, 19 December 2026 – 19 February 2027, live online 7:00–9:00 PM PKT, mentored research project.
 - Promise: walk away with one research manuscript, with guidance on drafting, journal submission and the publication process.
 - Seven modules: Basics of Bioinformatics; Structural Bioinformatics & Molecular Visualization; Whole-Genome Sequence Analysis
@@ -131,7 +132,8 @@ Previous trainings — owner asked on 10 Dec 2026 to remove them from the site a
 - Mar 2026 — In-Silico Drug Discovery, hands-on online course (certificates issued).
 - Dec 2025 — In-Silico Vaccine Design and Molecular Docking, hands-on online course (certificates issued).
 
-When the internship ends, update training.html and the "Latest training" band (chapter 05) on index.html, and move it into the previous list. The menu line "Applied Bioinformatics Internship from 19 December" is repeated in every HTML file.
+Menu (every HTML file): 00 Home … 04 Training ("Live online training for Pakistan"), 05 Internship ("Applied Bioinformatics Internship from 19 December"), 06 Team, 07 Research, 08 Founder, 09 Contact; Internship is also in the quick links and the footer Explore list. Menu titles scale with screen height so all 10 fit.
+When the internship ends, update internship.html, the band on training.html and chapter 05 on index.html.
 
 ## Open items to confirm with the owner
 1. Registration closing date for the Applied Bioinformatics Internship.

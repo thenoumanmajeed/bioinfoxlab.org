@@ -7,7 +7,8 @@ WHAT IS IN THIS FOLDER
   index.html        Home
   about.html        About BioInfoX and About the founder
   services.html     The eight service lines
-  training.html     Applied Bioinformatics Internship (19 Dec 2026 – 19 Feb 2027)
+  training.html     Training overview, links to the internship
+  internship.html   Applied Bioinformatics Internship (19 Dec 2026 – 19 Feb 2027)
   team.html         Team and advisors
   research.html     Selected publications
   contact.html      Contact details and project brief form
