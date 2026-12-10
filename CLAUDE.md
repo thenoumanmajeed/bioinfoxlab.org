@@ -27,7 +27,7 @@ Owner: Muhammad Nouman Majeed. Plain HTML/CSS/JS, no build step, no framework.
 | services.html | 8 service lines as a hover-preview index (rows link to each service page), turnaround list, how a project runs, reviewer-revision band |
 | molecular-docking.html, dft-quantum-chemistry.html, bioinformatics-genomics.html, network-pharmacology.html, vaccine-design.html, ai-cheminformatics.html | One page per service: steps, deliverables, turnaround, tools (only tools named elsewhere on the site), who works on it, Service JSON-LD |
 | molecular-dynamics.html | MD service page: protein–ligand/MM-PBSA deliverables, report excerpts (from the real report), 23 graphs from a 100 ns GROMACS run |
-| training.html | Figures, latest training (Applied Bioinformatics Internship), previous trainings |
+| training.html | Applied Bioinformatics Internship only: header, figures, programme details, fee and payment (no previous trainings) |
 | team.html | At a glance, founder, 7 experts, legal advisor, campus-network band (all bios in 3rd person; photos in assets/img/team/) |
 | campus-network.html | The 26 independent sales representatives as compact cards (moved off team.html) |
 | research.html | 4 featured papers, journals, link to founder.html#publications |
@@ -124,7 +124,7 @@ Latest (shown as the only current offer): **Applied Bioinformatics Internship** 
 - data-phases switch the student fee on 11 Dec, the text on 19 Dec (in progress) and on 20 Feb 2027 (complete, waitlist).
   No registration closing date was given; confirm with the owner.
 
-Previous trainings (from the owner's own records; web/LinkedIn search found nothing public):
+Previous trainings — owner asked on 10 Dec 2026 to remove them from the site and highlight only the internship (training.html no longer has a Previous trainings section; bioinformatics-cohort-2.html deleted). Kept here for reference only:
 - Oct–Nov 2026 — Bioinformatics Training Program, Cohort 3, 23 Oct – 20 Nov 2026, live weekend classes on Google Meet (machine learning, immunoinformatics and vaccine design, MD, cancer bioinformatics, mutation and variant analysis); PKR 1,000 students / 1,500 faculty.
 - Oct 2026 — Computational Research and Scientific Writing Training, 2 days, 10–11 Oct 2026, online, free (network pharmacology, AI-assisted scientific writing, manuscript preparation, journal submission).
 - Jun–Aug 2026 — 6-Week Bioinformatics Internship, 2026 Cohort, 25 Jun – 10 Aug 2026 (WGS, vaccine design/immunoinformatics, scientific writing, DFT with ORCA, MD with GROMACS).
