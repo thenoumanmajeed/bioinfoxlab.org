@@ -27,7 +27,7 @@ Owner: Muhammad Nouman Majeed. Plain HTML/CSS/JS, no build step, no framework.
 | services.html | 8 service lines as a hover-preview index (rows link to each service page), turnaround list, how a project runs, reviewer-revision band |
 | molecular-docking.html, dft-quantum-chemistry.html, bioinformatics-genomics.html, network-pharmacology.html, vaccine-design.html, ai-cheminformatics.html | One page per service: steps, deliverables, turnaround, tools (only tools named elsewhere on the site), who works on it, Service JSON-LD |
 | molecular-dynamics.html | MD service page: protein–ligand/MM-PBSA deliverables, report excerpts (from the real report), 23 graphs from a 100 ns GROMACS run |
-| training.html | Figures, latest training (Cohort 3), previous trainings |
+| training.html | Figures, latest training (Applied Bioinformatics Internship), previous trainings |
 | team.html | At a glance, founder, 7 experts, legal advisor, campus-network band (all bios in 3rd person; photos in assets/img/team/) |
 | campus-network.html | The 26 independent sales representatives as compact cards (moved off team.html) |
 | research.html | 4 featured papers, journals, link to founder.html#publications |
@@ -109,28 +109,36 @@ Three MD graphs are kept but not shown because they are flawed: 05_rmsd_matrix_2
 - Photos: assets/img/shoaib-siddique.webp (navy suit, glasses) and assets/img/mohsin-raza.webp (no glasses; source is only 237×254, ask for a larger one). assets/img/zeeshan-ghani.webp (Zeeshan, office photo, small source).
 
 ## Trainings
-Latest (shown as the only current offer): **Bioinformatics Training Program, Cohort 3**
-- 23 October – 20 November 2026, live weekend classes on Google Meet, for participants based in Pakistan.
-- Modules: Machine Learning; Immunoinformatics and Vaccine Design; Molecular Dynamics Simulation; Cancer Bioinformatics; Mutation and Variant Analysis.
-- Certificate, CV project, mentorship; top performers offered an internship at BioInfoX.
-- Fee: PKR 1,000 students, PKR 1,500 faculty and professionals. Registration closes 20 October 2026.
-- Register: trainings@bioinfoxlab.org or WhatsApp +92 309 2529763.
+Latest (shown as the only current offer): **Applied Bioinformatics Internship** (owner's poster, 10 Dec 2026: assets/img/applied-bioinformatics-internship-poster.webp)
+- 2-month online programme, 19 December 2026 – 19 February 2027, live online 7:00–9:00 PM PKT, mentored research project.
+- Promise: walk away with one research manuscript, with guidance on drafting, journal submission and the publication process.
+- Seven modules: Basics of Bioinformatics; Structural Bioinformatics & Molecular Visualization; Whole-Genome Sequence Analysis
+  (comparative genomics & pan-genome analysis); In Silico Vaccine Design; In Silico Drug Discovery & AMR; Nanoinformatics;
+  Research Data Analysis & Scientific Reporting.
+- Top two performers: PKR 10,000 each plus a certificate. On completion: present the project, certificate and internship letter
+  upon meeting the completion criteria.
+- Open to students, life sciences graduates, researchers and faculty. Limited seats. Fee: students PKR 2,000 until 10 Dec,
+  PKR 2,500 from 11 Dec; faculty & researchers PKR 3,000; eligible applicants can ask about discounts.
+- Register: https://forms.gle/aSktvqvy8JoLdf6K7 . Payment (as on the poster): UBL, BioInfoX SMC Private Limited, 0210399809266;
+  Easypaisa, Muhammad Nouman Majeed, 03448047667. Questions: director@bioinfoxlab.org, WhatsApp +92 309 2529763.
+- data-phases switch the student fee on 11 Dec, the text on 19 Dec (in progress) and on 20 Feb 2027 (complete, waitlist).
+  No registration closing date was given; confirm with the owner.
 
 Previous trainings (from the owner's own records; web/LinkedIn search found nothing public):
+- Oct–Nov 2026 — Bioinformatics Training Program, Cohort 3, 23 Oct – 20 Nov 2026, live weekend classes on Google Meet (machine learning, immunoinformatics and vaccine design, MD, cancer bioinformatics, mutation and variant analysis); PKR 1,000 students / 1,500 faculty.
 - Oct 2026 — Computational Research and Scientific Writing Training, 2 days, 10–11 Oct 2026, online, free (network pharmacology, AI-assisted scientific writing, manuscript preparation, journal submission).
 - Jun–Aug 2026 — 6-Week Bioinformatics Internship, 2026 Cohort, 25 Jun – 10 Aug 2026 (WGS, vaccine design/immunoinformatics, scientific writing, DFT with ORCA, MD with GROMACS).
 - Mar 2026 — In-Silico Drug Discovery, hands-on online course (certificates issued).
 - Dec 2025 — In-Silico Vaccine Design and Molecular Docking, hands-on online course (certificates issued).
 
-When Cohort 3 ends, update training.html and the "Latest training" band on index.html, and move Cohort 3 into the previous list.
+When the internship ends, update training.html and the "Latest training" band (chapter 05) on index.html, and move it into the previous list. The menu line "Applied Bioinformatics Internship from 19 December" is repeated in every HTML file.
 
 ## Open items to confirm with the owner
-1. Cohort 3 dates/fees/deadline still correct.
+1. Registration closing date for the Applied Bioinformatics Internship.
 2. Office location on the site: Lahore (current) or Sheikhupura.
 3. Any other previous trainings, workshops or courses to list.
 4. Photos for Shoaib, Mohsin and Zeeshan.
 5. University/field to show next to "PhD Scholar" (currently none is named).
-6. Registration form link (Google Form) for Cohort 3, if one should be linked.
 
 ## Launch checklist
 1. Upload the folder contents (including hidden .htaccess) to public_html, or drag the folder to app.netlify.com/drop.
