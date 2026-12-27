@@ -29,8 +29,8 @@ Owner: Muhammad Nouman Majeed. Plain HTML/CSS/JS, no build step, no framework.
 | molecular-dynamics.html | MD service page: protein–ligand/MM-PBSA deliverables, report excerpts (from the real report), 23 graphs from a 100 ns GROMACS run |
 | training.html | Training overview: header, figures, a "Now enrolling" band linking to internship.html (no previous trainings) |
 | internship.html | Applied Bioinformatics Internship: programme details, 7 modules, rewards, poster, fee, registration form and payment (own menu item 05, added 10 Dec 2026) |
-| team.html | At a glance, founder, 9 experts, legal advisor, campus-network band (all bios in 3rd person; photos in assets/img/team/) |
-| campus-network.html | The 33 independent sales representatives as compact cards (moved off team.html) |
+| team.html | At a glance, founder, 8 experts, legal advisor, campus-network band (all bios in 3rd person; photos in assets/img/team/) |
+| campus-network.html | The 31 independent sales representatives as compact cards (moved off team.html) |
 | research.html | 4 featured papers, journals, link to founder.html#publications |
 | contact.html | Email directory + project brief form: direct submit via Web3Forms once data-web3forms-key is filled in, otherwise the email app; WhatsApp send; ?service= pre-selects |
 | founder.html | Full profile of the founder: about, awards, 32 publications with search, NCBI records, talks, skills, courses (no degrees, no work history) |
