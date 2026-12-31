@@ -14,6 +14,13 @@
 - Molecular dynamics: PKR 5,000 to 10,000 for one complex, depending on simulation time and complex size; starting from $18 outside Pakistan.
 - Molecular docking: PKR 3,000 for 100 compounds against one protein; starting from $11 outside Pakistan.
 - DFT: PKR 2,500 per molecule; starting from $9 outside Pakistan.
+- MM-GBSA or MM-PBSA binding energy: from PKR 5,000 per MD run; starting from $18 outside Pakistan.
+- Bioinformatics: from PKR 20,000 per project; starting from $72 outside Pakistan.
+- Network pharmacology: from PKR 30,000 per study; starting from $108 outside Pakistan.
+- Immunoinformatics: from PKR 30,000 per multi-epitope vaccine design; starting from $108 outside Pakistan.
+- AI and cheminformatics: from PKR 10,000 per batch of compounds; starting from $36 outside Pakistan.
+- Training and consulting: from PKR 5,000 per session; starting from $18 outside Pakistan.
+- Manuscript revision and reviewer replies: from PKR 30,000 per paper; starting from $108 outside Pakistan.
 - Labs outside Pakistan can ask for a quote in US dollars.
 
 ## Services and typical turnaround (one standard system)
