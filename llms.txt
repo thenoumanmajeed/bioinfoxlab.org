@@ -10,10 +10,10 @@
 - The team's research is published in Scientific Reports, International Immunopharmacology, Molecular Genetics and Genomics, ChemistrySelect, Naunyn-Schmiedeberg's Archives of Pharmacology and other journals.
 - We take full responsibility for every analysis we perform; errors on our side are corrected and rerun at no charge.
 
-## Starting prices (PKR)
-- Molecular dynamics: PKR 5,000 to 10,000 for one complex, depending on simulation time and complex size.
-- Molecular docking: PKR 3,000 for 100 compounds against one protein.
-- DFT: PKR 2,500 per molecule.
+## Starting prices
+- Molecular dynamics: PKR 5,000 to 10,000 for one complex, depending on simulation time and complex size; starting from $18 outside Pakistan.
+- Molecular docking: PKR 3,000 for 100 compounds against one protein; starting from $11 outside Pakistan.
+- DFT: PKR 2,500 per molecule; starting from $9 outside Pakistan.
 - Labs outside Pakistan can ask for a quote in US dollars.
 
 ## Services and typical turnaround (one standard system)
