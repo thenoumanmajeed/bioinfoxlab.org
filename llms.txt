@@ -10,6 +10,12 @@
 - The team's research is published in Scientific Reports, International Immunopharmacology, Molecular Genetics and Genomics, ChemistrySelect, Naunyn-Schmiedeberg's Archives of Pharmacology and other journals.
 - We take full responsibility for every analysis we perform; errors on our side are corrected and rerun at no charge.
 
+## Starting prices (PKR)
+- Molecular dynamics: PKR 5,000 to 10,000 for one complex, depending on simulation time and complex size.
+- Molecular docking: PKR 3,000 for 100 compounds against one protein.
+- DFT: PKR 2,500 per molecule.
+- Labs outside Pakistan can ask for a quote in US dollars.
+
 ## Services and typical turnaround (one standard system)
 - [Molecular dynamics simulation](https://bioinfoxlab.org/molecular-dynamics.html): GROMACS, OpenMM, ACEMD3; AMBER and CHARMM force fields; MM-PBSA and MM-GBSA. About 3 days per 100 ns. Deliverables: trajectories and topologies, graphs as images and xmgrace files, structure snapshots, a trajectory movie and a written report. The page shows all 23 graphs from a real 100 ns run, also as a downloadable sample report: https://bioinfoxlab.org/assets/md/BioInfoX-MD-Sample-Report.pdf
 - [Molecular docking and virtual screening](https://bioinfoxlab.org/molecular-docking.html): docking, virtual screening, interaction analysis and ADMET prediction. About 2 days.
