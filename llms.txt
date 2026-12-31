@@ -11,7 +11,7 @@
 - We take full responsibility for every analysis we perform; errors on our side are corrected and rerun at no charge.
 
 ## Services and typical turnaround (one standard system)
-- [Molecular dynamics simulation](https://bioinfoxlab.org/molecular-dynamics.html): GROMACS, OpenMM, ACEMD3; AMBER and CHARMM force fields; MM-PBSA and MM-GBSA. About 3 days per 100 ns. Deliverables: trajectories and topologies, graphs as images and xmgrace files, structure snapshots, a trajectory movie and a written report. The page shows all 23 graphs from a real 100 ns run.
+- [Molecular dynamics simulation](https://bioinfoxlab.org/molecular-dynamics.html): GROMACS, OpenMM, ACEMD3; AMBER and CHARMM force fields; MM-PBSA and MM-GBSA. About 3 days per 100 ns. Deliverables: trajectories and topologies, graphs as images and xmgrace files, structure snapshots, a trajectory movie and a written report. The page shows all 23 graphs from a real 100 ns run, also as a downloadable sample report: https://bioinfoxlab.org/assets/md/BioInfoX-MD-Sample-Report.pdf
 - [Molecular docking and virtual screening](https://bioinfoxlab.org/molecular-docking.html): docking, virtual screening, interaction analysis and ADMET prediction. About 2 days.
 - [DFT and quantum chemistry](https://bioinfoxlab.org/dft-quantum-chemistry.html): ORCA; geometry optimisation, HOMO–LUMO, MEP and reactivity descriptors, for drug molecules and materials. About 2 days per molecule.
 - [Bioinformatics and genomics](https://bioinfoxlab.org/bioinformatics-genomics.html): whole-genome sequencing analysis, NCBI submission, RNA-seq, sequence analysis, protein modelling and primer design. 3–5 days.
