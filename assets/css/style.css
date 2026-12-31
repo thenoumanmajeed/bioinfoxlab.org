@@ -797,10 +797,10 @@ html:not(.js) .loader{display:none}
 .nav-quick a::after{content:"";position:absolute;left:12px;right:12px;bottom:4px;height:2px;background:var(--bright);transform:scaleX(0);transform-origin:left;transition:transform .45s var(--ease)}
 .nav-quick a:hover,.nav-quick a[aria-current="page"]{color:var(--white)}
 .nav-quick a:hover::after,.nav-quick a[aria-current="page"]::after{transform:scaleX(1)}
-@media (min-width:1101px){.nav-quick{display:flex}.nav-quick + .nav-clock{margin-left:12px}}
+@media (min-width:1181px){.nav-quick{display:flex}.nav-quick + .nav-clock{margin-left:12px}}
 .nav-quick a{white-space:nowrap}.nav .nav-cta{flex:none;white-space:nowrap}
-@media (min-width:1101px) and (max-width:1380px){.nav-inner{gap:16px}.nav-quick a{padding:10px 7px;font-size:13px}.nav-quick a::after{left:7px;right:7px}.nav-quick + .nav-clock{display:none}}
-@media (min-width:1101px) and (max-width:1380px){.nav-clock{display:none}}
+@media (min-width:1181px) and (max-width:1380px){.nav-inner{gap:16px}.nav-quick a{padding:10px 7px;font-size:13px}.nav-quick a::after{left:7px;right:7px}.nav-quick + .nav-clock{display:none}}
+@media (min-width:1181px) and (max-width:1380px){.nav-clock{display:none}}
 
 /* trust strip (home hero) */
 .trust{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px 36px;align-items:center;margin-top:40px;padding-top:22px;border-top:1px solid var(--ink-line)}
