@@ -181,10 +181,10 @@ document.documentElement.classList.add('js');
     if(window.gtag)window.gtag('event','generate_lead',{method:'contact_form',service:b.svc});
     if(!key){viaEmail(b);return;}
     send.disabled=true;st.className='status';st.textContent='Sending your brief...';
-    var fd=new FormData(form);fd.append('access_key',key);fd.append('subject',b.subject);fd.append('from_name','BioInfoX website');fd.append('replyto',val('f-email'));
+    var fd=new FormData(form);fd.append('access_key',key);fd.append('subject','BioInfoX Quote Request: '+b.svc);fd.append('from_name','BioInfoX website');fd.append('replyto',val('f-email'));
     fetch('https://api.web3forms.com/submit',{method:'POST',body:fd,headers:{Accept:'application/json'}})
       .then(function(r){return r.json().then(function(j){return {ok:r.ok&&j.success,j:j};});})
-      .then(function(res){if(res.ok){st.className='status ok';st.textContent='Thank you. Your brief has reached '+b.to+'; we will reply with the scope, timeline and quote. Send any structure files by email or WhatsApp.';form.reset();update();}else{viaEmail(b);}})
+      .then(function(res){if(res.ok){st.className='status ok';st.textContent='Thank you, your brief has been sent. We will reply by email with the scope, the timeline and a quote. You can send structure files to '+b.to+' or on WhatsApp.';form.reset();update();}else{viaEmail(b);}})
       .catch(function(){viaEmail(b);})
       .then(function(){send.disabled=false;});
   });
