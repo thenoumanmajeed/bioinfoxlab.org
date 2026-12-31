@@ -1,5 +1,2 @@
 exclude:
-  - CLAUDE.md
   - README.md
-  - README.txt
-  - tools/

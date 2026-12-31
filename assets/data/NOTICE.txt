@@ -1,0 +1,5 @@
+Data sources for the 3D scenes on bioinfoxlab.org
+
+Adenylate kinase: PDB entries 4AKE and 1AKE (RCSB Protein Data Bank, CC0). Transition trajectory and DPPC vesicle coordinates from the MDAnalysis test data (LGPL-3.0-or-later).
+Gold nanoparticle, B-DNA, target network and logo shape: built by BioInfoX.
+Typeface: Montserrat, SIL Open Font License 1.1 (see assets/fonts/OFL.txt).

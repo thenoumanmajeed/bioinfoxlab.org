@@ -6,7 +6,7 @@
 - More than 1,000 projects completed for researchers worldwide.
 - 2,000+ students trained and 200 interns mentored; trainings are online, for participants in Pakistan.
 - Up to ten molecular dynamics simulations run in parallel, from 100 ns to 2,000 ns.
-- Founder and CEO: Muhammad Nouman Majeed, PhD Scholar and bioinformatician; 36 peer-reviewed articles, 200 citations, h-index 10 (Google Scholar).
+- Founder and CEO: Muhammad Nouman Majeed, bioinformatician; 36 peer-reviewed articles, 200 citations, h-index 10 (Google Scholar).
 - The team's research is published in Scientific Reports, International Immunopharmacology, Molecular Genetics and Genomics, ChemistrySelect, Naunyn-Schmiedeberg's Archives of Pharmacology and other journals.
 - We take full responsibility for every analysis we perform; errors on our side are corrected and rerun at no charge.
 
